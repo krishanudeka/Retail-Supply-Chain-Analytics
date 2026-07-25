@@ -299,11 +299,4 @@ This project demonstrates:
 
 ## Author
 
-**Mahdi Dadgar**
-
-Career switcher into Data Analytics, Business Intelligence, Data Science, and AI.
-
-Background: PhD in Animal Science and Animal Nutrition.
-
-Focus: SQL, Power BI, Python, machine learning, business analytics, and responsible AI.
-
+**Krishanu Deka**
