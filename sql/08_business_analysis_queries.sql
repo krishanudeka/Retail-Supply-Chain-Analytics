@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 08_business_analysis_queries.sql
--- Purpose: Business analysis queries for retail sales performance
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- ============================================================
