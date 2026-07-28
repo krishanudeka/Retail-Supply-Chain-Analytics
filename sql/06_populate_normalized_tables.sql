@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 06_populate_normalized_tables.sql
--- Purpose: Populate normalized relational tables from staging data
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- ============================================================
