@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 04_data_quality_checks.sql
--- Purpose: Validate imported staging data before normalization
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- 1. Total number of rows
