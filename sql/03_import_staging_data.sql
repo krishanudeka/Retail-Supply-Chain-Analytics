@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 03_import_staging_data.sql
--- Purpose: Import processed Global Superstore CSV into staging table
--- ============================================================
-
 USE retail_sales_analytics;
 
 LOAD DATA LOCAL INFILE 'C:/Users/mdadg/Desktop/End-to-End Retail Sales Analytics Using SQL and Power BI/Data/processed/global_superstore_import.csv'
