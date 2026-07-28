@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 02_create_staging_table.sql
--- Purpose: Create a staging table for the raw Global Superstore dataset
--- ============================================================
-
 USE retail_sales_analytics;
 
 DROP TABLE IF EXISTS stg_global_superstore;
