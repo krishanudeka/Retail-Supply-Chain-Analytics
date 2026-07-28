@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 05_create_normalized_tables.sql
--- Purpose: Create normalized relational tables from the staging dataset
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- Drop child tables first to avoid foreign key conflicts
