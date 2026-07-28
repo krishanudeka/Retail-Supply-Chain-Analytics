@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 07_relationship_integrity_checks.sql
--- Purpose: Validate relationships and referential integrity after normalization
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- ============================================================
