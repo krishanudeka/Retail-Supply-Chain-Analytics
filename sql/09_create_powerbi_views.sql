@@ -1,10 +1,3 @@
--- ============================================================
--- Project: End-to-End Retail Sales Analytics Using SQL and Power BI
--- Author: Mahdi Dadgar
--- Script: 09_create_powerbi_views.sql
--- Purpose: Create business-ready SQL views for Power BI reporting
--- ============================================================
-
 USE retail_sales_analytics;
 
 -- ============================================================
